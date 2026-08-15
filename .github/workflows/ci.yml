@@ -47,7 +47,7 @@ jobs:
         run: cargo build --all-targets
 
       - name: Install nextest
-        uses: taiki-e/install-action@0fd46367812ee04360509b4169d9f659d6892bb2 # v2
+        uses: taiki-e/install-action@b20dedce73af6905cdc30d6611090c9b67557c8d # v2
         with:
           tool: nextest
 
